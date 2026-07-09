@@ -43,13 +43,14 @@ const FEATURES: Feature[] = [
   },
   {
     key: "multi",
-    eyebrow: "Dock icons",
-    title: "Each Pop, its own icon.",
+    eyebrow: "Pop Groups",
+    title: "One icon per project.",
     blurb:
-      "Pin any Pop to the Dock and click straight into it — no carousel, no menus.",
-    img: "/pop-dockicons.png", // real shot: open Work Pop above a Dock row of 7 distinct Pop icons
+      "Give any Pop its own Dock icon — or group related Pops behind a single icon and swipe through just those. A quick switcher jumps you straight to any Pop.",
+    img: "/pop-dockicons.png", // reduced-motion / poster fallback
+    video: "/pop-groups.mp4",
     accent: "20,184,166", // teal
-    clip: "Multiple Dock Icons",
+    clip: "Pop Groups",
   },
   {
     key: "quicklook",
@@ -105,6 +106,20 @@ const CATALOG: CatalogGroup[] = [
       { text: "Pin Pops to your Dock via the free DockPops Companion app (recommended)", free: true },
       { text: "Or via macOS Shortcuts — guided 4-step walkthrough in the app", free: true },
       { text: "Dynamic Icon works on every linked Pop", free: true },
+      { text: "Pop Groups — group related Pops behind one Dock icon and swipe through just that set", free: false },
+      { text: "Quick switcher — jump straight to any Pop from an inline menu", free: false },
+    ],
+  },
+  {
+    emoji: "🎨",
+    category: "Themes & Appearance",
+    features: [
+      { text: "Built-in themes — Default, Sunset, Ocean, Matrix, Noir, and more", free: false },
+      { text: "Restyle a Pop top to bottom, then save the whole look as your own theme", free: false },
+      { text: "Background: color, gradient, or your own photo — with a Glass Effect slider", free: false },
+      { text: "Add a single-color or gradient border", free: false },
+      { text: "Set the app-label font, weight, size, and color per Pop", free: false },
+      { text: "The Dock icon matches the Pop's theme automatically", free: false },
     ],
   },
   {
@@ -286,7 +301,7 @@ function MediaCard({
       >
         {/* Video slots autoplay muted+looped; reduced-motion users get the poster
             still instead (the @media query below swaps them). Same box either way. */}
-        <div className="relative aspect-[4/3]">
+        <div className={`relative ${feature.video ? "aspect-square" : "aspect-[4/3]"}`}>
           {feature.video ? (
             <>
               {/* p-3 inset + rounded-xl (12px) on the video = corners concentric
@@ -300,7 +315,7 @@ function MediaCard({
                   poster={feature.img}
                   preload="metadata"
                   aria-hidden
-                  className="h-full w-full rounded-xl object-cover"
+                  className="h-full w-full rounded-xl object-contain"
                 >
                   <source src={feature.video} type="video/mp4" />
                 </video>
@@ -314,7 +329,7 @@ function MediaCard({
                     fill
                     sizes="(max-width: 768px) 100vw, 520px"
                     quality={90}
-                    className="rounded-xl object-cover"
+                    className="rounded-xl object-contain"
                   />
                 </div>
               </div>
@@ -355,27 +370,30 @@ function FeatureRow({ feature, flip }: { feature: Feature; flip: boolean }) {
 }
 
 /* ── "Make it yours" — the one interactive moment after the hero ── */
-/* Each swatch swaps the real Work-Pop screenshot to its tint. rgb matches the shot. */
-const TINTS = [
-  { name: "Blueberry", rgb: "59,130,246", img: "/work-blue.png" },
-  { name: "Mint", rgb: "52,199,89", img: "/work-green.png" },
-  { name: "Tangerine", rgb: "249,115,22", img: "/work-orange.png" },
-  { name: "Grape", rgb: "168,85,247", img: "/work-purple.png" },
+/* Each swatch swaps the real Work-Pop screenshot to a built-in theme. rgb = the
+   theme's accent, driving the swatch dot + the soft glow behind the popover. */
+const THEMES = [
+  { name: "Default", rgb: "226,228,233", img: "/theme-default.png" },
+  { name: "Ocean", rgb: "26,120,150", img: "/theme-ocean.png" },
+  { name: "Sunset", rgb: "244,150,96", img: "/theme-sunset.png" },
+  { name: "Grape", rgb: "138,92,230", img: "/theme-grape.png" },
+  { name: "Forest", rgb: "74,110,66", img: "/theme-forest.png" },
+  { name: "Matrix", rgb: "34,197,94", img: "/theme-matrix.png" },
 ];
 
 function MakeItYoursRow() {
   const { ref, visible } = useReveal<HTMLDivElement>();
-  const [tint, setTint] = useState(TINTS[0]);
+  const [tint, setTint] = useState(THEMES[0]);
   return (
     <div ref={ref} className="grid md:grid-cols-2 gap-8 md:gap-14 items-center py-14 md:py-20">
       <div className={`reveal ${visible ? "is-visible" : ""}`}>
-        <Eyebrow accent={tint.rgb}>Customize</Eyebrow>
+        <Eyebrow accent={tint.rgb}>Themes</Eyebrow>
         <h3 className="text-3xl md:text-4xl font-bold mt-3 mb-4 leading-tight">Make it yours.</h3>
         <p className="text-lg text-white/60 leading-relaxed max-w-md mb-6">
-          Colors, custom Dock icons, grid density, hover, and sizes. Pick a color to see it change.
+          Pick a theme — Sunset, Ocean, Matrix — or restyle a Pop top to bottom: background, glass, border, and app-label fonts. The Dock icon matches. Tap a theme to see it shift.
         </p>
-        <div className="flex gap-3" role="group" aria-label="Pop color">
-          {TINTS.map((t) => (
+        <div className="flex gap-3" role="group" aria-label="Pop theme">
+          {THEMES.map((t) => (
             <button
               key={t.name}
               onClick={() => setTint(t)}
@@ -408,7 +426,7 @@ function MakeItYoursRow() {
             }}
           >
             <div className="relative aspect-[4/3]">
-              {TINTS.map((t) => (
+              {THEMES.map((t) => (
                 <Image
                   key={t.name}
                   src={t.img}

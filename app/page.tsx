@@ -7,14 +7,14 @@ import DirectDownloadButton from "./DirectDownloadButton";
 
 export const metadata: Metadata = {
   openGraph: {
-    title: "DockPops — The Missing Launcher for Your Dock",
-    description: "iPhone folders for your Mac Dock. Apps, files, and folders — Quick Look any of them with Space. Multiple Dock icons, Menu Bar mode, fully keyboard-driven. Native Mac app, no tracking.",
+    title: "DockPops — Custom Folders for Your Mac Dock",
+    description: "Beautiful custom folders for your Dock. Group apps, files, and links into Pops, then theme each with gradients, glass, and matching Dock icons. Quick Look, Pop Groups, on-device SmartyPops. No subscription.",
     images: [{ url: "/preview.png", width: 1280, height: 720 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DockPops — The Missing Launcher for Your Dock",
-    description: "iPhone folders for your Mac Dock. Apps, files, and folders — Quick Look any of them with Space. Multiple Dock icons, Menu Bar mode, fully keyboard-driven. Native Mac app, no tracking.",
+    title: "DockPops — Custom Folders for Your Mac Dock",
+    description: "Beautiful custom folders for your Dock. Group apps, files, and links into Pops, then theme each with gradients, glass, and matching Dock icons. Quick Look, Pop Groups, on-device SmartyPops. No subscription.",
     images: ["/preview.png"],
   },
 };
@@ -145,7 +145,11 @@ export default function DockPopsPage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-orange-400 mt-0.5">&#10003;</span>
-                  Per-Pop color for the popover
+                  Pop Groups &amp; the quick switcher
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-orange-400 mt-0.5">&#10003;</span>
+                  Themes &mdash; gradients, glass, borders &amp; app-label fonts
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-orange-400 mt-0.5">&#10003;</span>
@@ -251,12 +255,20 @@ const FAQ_ITEMS: { q: string; a: string }[] = [
     a: "macOS 26 (Tahoe) removed Launchpad. DockPops covers a similar use case — a grid of apps you click from your Dock — but you build each Pop yourself: pick the apps, files, and folders, name it, and add as many Pops as you want. Multiple Pops, swipeable. Works on macOS 14, 15, and 26.",
   },
   {
+    q: "What are Pop Groups?",
+    a: "Pop Groups let one Dock icon hold a set of related Pops you swipe through — one icon per project, mood, or context, instead of a Dock full of them. A quick switcher jumps you straight to any Pop from an inline menu. You can still pin any single Pop to its own Dock icon — use whichever fits.",
+  },
+  {
+    q: "Can I theme my Pops?",
+    a: "Yes. Each Pop can use a built-in theme — Sunset, Ocean, Matrix, Noir, and more — or you can restyle it top to bottom: background color, gradient, or your own photo (with a Glass Effect slider), a single-color or gradient border, and the app-label font, weight, size, and color. The Pop's Dock icon matches its theme automatically. Theming is a Premium feature.",
+  },
+  {
     q: "How is DockPops different from Alfred, Raycast, or Spotlight?",
     a: "Alfred, Raycast, and Spotlight are hotkey-driven search overlays — invisible until you summon them. DockPops sits in your Dock, always visible. You curate Pops (named buckets of apps, files, and folders) instead of searching. Different mental model: pre-organized one click away, not search-and-find. Many users keep both.",
   },
   {
     q: "What do I get for $1.99?",
-    a: "One-time purchase, no subscription. Premium unlocks up to 20 Pops with 25 items each, files and folders in any Pop, folder browsing, custom Dock icons per Pop, SmartyPops AI suggestions, sort modes, Pop Out floating windows, and more. Free DockPops gives you 2 Pops with 6 apps each — enough to try the core feel.",
+    a: "One-time purchase, no subscription. Premium unlocks up to 20 Pops with 25 items each, files and folders in any Pop, folder browsing, Pop Groups and the quick switcher, deep theming, a Dock icon for any Pop, SmartyPops AI suggestions, sort modes, Pop Out floating windows, and more. Free DockPops gives you 2 Pops with 6 apps each — enough to try the core feel.",
   },
   {
     q: "Does DockPops collect data about me?",

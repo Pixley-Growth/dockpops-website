@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   // Absolute base so OpenGraph/Twitter images (e.g. "/preview.png") resolve to
   // real URLs in social/iMessage cards instead of localhost.
   metadataBase: new URL("https://dockpops.com"),
-  title: "DockPops — The Missing App Launcher for Your Dock",
+  title: "DockPops — Custom Folders for Your Mac Dock",
   description:
-    "Swipeable app groups in your Dock. Organize apps, files, and folders into named Pops. SmartyPops suggests groups for you. Native Mac app, no tracking, fully sandboxed.",
+    "Beautiful custom folders for your Dock. Group apps, files, and links into Pops — then theme each with gradients, glass, and matching Dock icons. On-device SmartyPops. The Launchpad alternative for your Mac. No subscription.",
   alternates: { canonical: "/" },
 };
 
