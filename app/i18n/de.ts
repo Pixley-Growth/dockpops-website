@@ -163,6 +163,22 @@ export const de: Dict = {
         a: "Premium ist ein einmaliger Kauf, nie ein Abo. Es schaltet bis zu 100 Pops mit je 25 Elementen frei, dazu Dateien und Ordner, Designs und PopFX, die Listen- und Kachelansicht, einen Tastaturkurzbefehl für jeden Pop, den Assistenten und mehr. Das kostenlose DockPops bietet dir 2 Pops mit je 6 Elementen — genug, um es richtig auszuprobieren.",
       },
       {
+        q: "Ich habe vor dem Wechsel zu Polar einen Lizenzschlüssel gekauft. Funktioniert er noch?",
+        a: "Ja. Lizenzen für den direkten Download laufen jetzt über unseren neuen Shop-Anbieter Polar, und jeder früher gekaufte Schlüssel funktioniert dort auch. Du musst nichts tun.",
+      },
+      {
+        q: "Auf wie vielen Macs kann ich meinen Lizenzschlüssel nutzen?",
+        a: "Auf bis zu 5 gleichzeitig. Um DockPops auf einen anderen Mac umzuziehen, öffne auf dem alten Mac Einstellungen › Allgemein und klicke auf „Diesen Mac deaktivieren“. Gib dann deinen Schlüssel auf dem neuen Mac ein. Hast du den alten Mac nicht mehr, kannst du ihn im Kundenportal unter polar.sh/pixley/portal freigeben oder uns schreiben.",
+      },
+      {
+        q: "Ich habe meinen Lizenzschlüssel verloren. Wo finde ich ihn?",
+        a: "Er steht in der E-Mail, die du beim Kauf von Premium bekommen hast. Du kannst dich auch mit dieser E-Mail-Adresse im Kundenportal unter polar.sh/pixley/portal anmelden und ihn dort sehen. Kommst du nicht weiter? Schreib an dockpops@pixleygrowth.com.",
+      },
+      {
+        q: "Ich habe Premium im Mac App Store gekauft. Brauche ich einen Lizenzschlüssel?",
+        a: "Nein. In der Version aus dem Mac App Store ist Premium ein In-App-Kauf, der an deinen Apple Account gebunden ist; auf einem anderen Mac nutzt du „Kauf wiederherstellen“. Lizenzschlüssel gelten für den direkten Download von dieser Website, und beides wird getrennt gekauft.",
+      },
+      {
         q: "Sammelt DockPops Daten über mich?",
         a: "Nein. Keine Analysen, kein Tracking, keine Werbung. Deine Pops bleiben auf deinem Mac. Die App-Vorschläge entstehen auf deinem Mac. Der Assistent nutzt Apple Intelligence, das in der Version aus dem Mac App Store über Apples Private Cloud Compute antworten kann.",
       },

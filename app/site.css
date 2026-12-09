@@ -753,7 +753,7 @@ button.dp-tile[aria-pressed="true"] .dp-dock-label { opacity: 0; }
 .dp-plan-price .dp-plan-once { font: 700 22px/1.2 var(--font-display); color: var(--ink); }
 .dp-plan-line { margin: 8px 0 0; color: var(--ink-2); font-size: 15px; }
 .dp-plan ul { margin: 22px 0 0; padding: 0; list-style: none; display: grid; gap: 11px; font-size: 15px; line-height: 1.35; }
-/* Premium for the direct download: bought on Lemon Squeezy, set apart from the plan's list. */
+/* Premium for the direct download: bought on Polar, set apart from the plan's list. */
 .dp-plan-direct {
   margin: 22px 0 0;
   padding-top: 16px;
