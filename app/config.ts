@@ -5,8 +5,9 @@
  *  is the US figure. */
 export const PREMIUM_PRICE: string | null = "$3.99";
 
-/** Where the direct download's Premium is bought: the production Lemon Squeezy checkout, the same
- *  URL the app's Unlock button opens (LSConfiguration.checkoutURL, Release). It emails a license
- *  key for the direct download; the App Store version unlocks in the app. */
+/** Where the direct download's Premium is bought: the production Polar checkout, the same URL the
+ *  app's Unlock button opens from 6.6.1 (LSConfiguration.checkoutURL, Release). It emails a license
+ *  key for the direct download; the App Store version unlocks in the app. Before 6.6.1 the app
+ *  checks keys only with Lemon Squeezy, so this moved off LS once most users had 6.6.1. */
 export const PREMIUM_CHECKOUT_URL =
-  "https://dockpops.lemonsqueezy.com/checkout/buy/dfb0e27b-9eb3-4fd9-85c2-2b1740d36a8f";
+  "https://buy.polar.sh/polar_cl_xwGsQ2aQatSAeZioxNGLnt4twRJ8ZtBO5jn8V0nrmu0";
