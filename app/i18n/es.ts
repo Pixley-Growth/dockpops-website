@@ -157,6 +157,22 @@ export const es: Dict = {
         a: "Premium es una sola compra, nunca una suscripción. Desbloquea hasta 100 Pops con 25 elementos cada uno, archivos y carpetas, temas y PopFX, las vistas Lista y Mosaicos, un atajo de teclado para cada Pop, el Asistente y más. La versión gratuita de DockPops te da 2 Pops con 6 elementos cada uno, suficiente para probarlo bien.",
       },
       {
+        q: "Compré una clave de licencia antes del cambio a Polar. ¿Sigue funcionando?",
+        a: "Sí. Las licencias de la descarga directa ahora pasan por nuestro nuevo proveedor de tienda en línea, Polar, y todas las claves compradas antes también funcionan ahí. No tienes que hacer nada.",
+      },
+      {
+        q: "¿En cuántas Mac puedo usar mi clave de licencia?",
+        a: "En hasta 5 a la vez. Para pasar DockPops a otra Mac, abre Ajustes › General en la Mac anterior y haz clic en Desactivar esta Mac; luego escribe tu clave en la nueva. Si ya no tienes la Mac anterior, puedes liberarla desde el portal de clientes en polar.sh/pixley/portal o escribirnos.",
+      },
+      {
+        q: "Perdí mi clave de licencia. ¿Cómo la encuentro?",
+        a: "Está en el correo que recibiste al comprar Premium. También puedes iniciar sesión en el portal de clientes en polar.sh/pixley/portal con ese correo para verla. ¿Sigues con problemas? Escríbenos a dockpops@pixleygrowth.com.",
+      },
+      {
+        q: "Compré Premium en la Mac App Store. ¿Necesito una clave de licencia?",
+        a: "No. En la versión de la Mac App Store, Premium es una compra dentro de la app vinculada a tu cuenta de Apple; en otra Mac, usa Restaurar compra. Las claves de licencia son para la descarga directa desde este sitio, y las dos se compran por separado.",
+      },
+      {
         q: "¿DockPops recopila datos sobre mí?",
         a: "No. Sin análisis, sin rastreo, sin anuncios. Tus Pops se quedan en tu Mac. Las sugerencias de apps se generan en tu Mac. El Asistente usa Apple Intelligence, que en la versión del Mac App Store puede responder mediante Private Cloud Compute de Apple.",
       },

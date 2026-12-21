@@ -13,7 +13,7 @@ export const metadata: Metadata = {
    (docs/help/17-privacy-and-data-mas.md) and direct-download (…-complete.md) versions — so the
    website and the app state the same thing. Where the two builds differ, both are given.
    Update LAST_UPDATED when the policy text changes. */
-const LAST_UPDATED = "October 6, 2026";
+const LAST_UPDATED = "December 9, 2026";
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
@@ -96,7 +96,7 @@ export default function PrivacyPage() {
           <Build title="Direct download">
             <ul className="list-disc pl-5 space-y-1.5">
               <li><strong className={strong}>Update checks</strong> — DockPops checks for a new version when it opens and once a day, from DockPops&apos;s update page on GitHub. You can also choose DockPops → Check for Updates…. No personal data is sent.</li>
-              <li><strong className={strong}>Your license</strong> — when you activate or deactivate a license, and now and then to confirm it&apos;s still valid, DockPops contacts the license service (Lemon Squeezy) with your license key.</li>
+              <li><strong className={strong}>Your license</strong> — when you activate or deactivate a license, and now and then to confirm it&apos;s still valid, DockPops contacts the license service (Polar, or Lemon Squeezy for a key bought there) with your license key.</li>
             </ul>
             <p>Aside from favicon fetches, update checks, and license checks, the direct download never reaches the internet on its own.</p>
           </Build>

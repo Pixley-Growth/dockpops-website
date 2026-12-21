@@ -124,7 +124,7 @@ export const en = {
       "Pin a Pop, Open All, and more sort orders",
       "The Assistant (macOS 27) and Apple Intelligence suggestions (macOS 26)",
     ],
-    // The direct download's Premium is bought on Lemon Squeezy, which emails a license key.
+    // The direct download's Premium is bought on Polar, which emails a license key.
     directLead: "Using the direct download?",
     directLink: "Buy Premium",
     directNote: "Your license key arrives by email.",
@@ -159,6 +159,22 @@ export const en = {
       {
         q: "What does Premium cost?",
         a: "Premium is one purchase, never a subscription. It unlocks up to 100 Pops with 25 items each, files and folders, themes and PopFX, List and Tiles views, a keyboard shortcut for each Pop, the Assistant, and more. Free DockPops gives you 2 Pops with 6 items each, enough to try it properly.",
+      },
+      {
+        q: "I bought a license key before the move to Polar. Does it still work?",
+        a: "Yes. Licenses for the direct download now go through our new storefront provider, Polar, and every key bought earlier works there too. There’s nothing to do.",
+      },
+      {
+        q: "How many Macs can I use my license key on?",
+        a: "Up to 5 at a time. To move DockPops to a different Mac, open Settings › General on the old Mac and click Deactivate This Mac, then enter your key on the new one. If you no longer have the old Mac, you can free it from the customer portal at polar.sh/pixley/portal, or write to us.",
+      },
+      {
+        q: "I lost my license key. How do I find it?",
+        a: "It’s in the email you got when you bought Premium. You can also sign in to the customer portal at polar.sh/pixley/portal with that email address to see it. Still stuck? Write to dockpops@pixleygrowth.com.",
+      },
+      {
+        q: "I bought Premium in the Mac App Store. Do I need a license key?",
+        a: "No. In the Mac App Store version, Premium is an in-app purchase tied to your Apple Account; on another Mac, use Restore Purchase. License keys are for the direct download from this site, and the two are bought separately.",
       },
       {
         q: "Does DockPops collect data about me?",

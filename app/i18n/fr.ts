@@ -159,6 +159,22 @@ export const fr: Dict = {
         a: "Premium s’achète une seule fois, jamais sous forme d’abonnement. Il débloque jusqu’à 100 Pops de 25 éléments chacun, les fichiers et dossiers, les thèmes et PopFX, les présentations Liste et Tuiles, un raccourci clavier pour chaque Pop, l’Assistant et bien plus encore. La version gratuite de DockPops vous donne 2 Pops de 6 éléments chacun, de quoi l’essayer vraiment.",
       },
       {
+        q: "J’ai acheté une clé de licence avant le passage à Polar. Fonctionne-t-elle toujours ?",
+        a: "Oui. Les licences du téléchargement direct passent désormais par notre nouveau prestataire de vente, Polar, et toutes les clés achetées auparavant y fonctionnent aussi. Vous n’avez rien à faire.",
+      },
+      {
+        q: "Sur combien de Mac puis-je utiliser ma clé de licence ?",
+        a: "Sur 5 Mac au maximum en même temps. Pour passer DockPops sur un autre Mac, ouvrez Réglages › Général sur l’ancien Mac et cliquez sur « Désactiver ce Mac », puis saisissez votre clé sur le nouveau. Si vous n’avez plus l’ancien Mac, vous pouvez le libérer depuis le portail client à l’adresse polar.sh/pixley/portal, ou nous écrire.",
+      },
+      {
+        q: "J’ai perdu ma clé de licence. Comment la retrouver ?",
+        a: "Elle se trouve dans l’e-mail reçu lors de l’achat de Premium. Vous pouvez aussi vous connecter au portail client à l’adresse polar.sh/pixley/portal avec cette adresse e-mail pour la voir. Toujours bloqué ? Écrivez-nous à dockpops@pixleygrowth.com.",
+      },
+      {
+        q: "J’ai acheté Premium sur le Mac App Store. Ai-je besoin d’une clé de licence ?",
+        a: "Non. Dans la version du Mac App Store, Premium est un achat intégré lié à votre compte Apple ; sur un autre Mac, utilisez « Restaurer l’achat ». Les clés de licence concernent le téléchargement direct depuis ce site, et les deux s’achètent séparément.",
+      },
+      {
         q: "DockPops collecte-t-il des données sur moi ?",
         a: "Non. Aucun outil d’analyse, aucun pistage, aucune publicité. Vos Pops restent sur votre Mac. Les suggestions d’apps sont générées sur votre Mac. L’Assistant utilise Apple Intelligence, qui, dans la version Mac App Store, peut répondre via Private Cloud Compute d’Apple.",
       },
