@@ -195,6 +195,8 @@ export const en = {
   footer: {
     rights: "Pixley Growth LLC. All rights reserved.",
     privacy: "Privacy Policy",
+    /** The guides are English only, so other languages set null and show no link. */
+    guides: "Guides" as string | null,
     support: "Support",
     language: "Language",
   },
