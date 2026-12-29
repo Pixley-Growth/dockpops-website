@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { en } from "../../i18n/en";
 
 /* The help topics, read at build time from content/help/en/ (copies of the app's docs/help,
    kept in step by tools/sync-help.mjs). One topic per file, except where the Mac App Store
@@ -25,7 +26,10 @@ export type Topic = {
   body: string | Record<Build, string>;
 };
 
-const read = (file: string) => readFileSync(join(DIR, file), "utf8");
+/** The app's help writes to dockpops@applacat.com; the website's support address is the
+ *  site's own (owner, 2026-12-29). Swapped here so the copies stay byte-identical to the app's. */
+const read = (file: string) =>
+  readFileSync(join(DIR, file), "utf8").replaceAll("dockpops@applacat.com", en.support.email);
 
 function parse(text: string) {
   const title = text.match(/^# (.+)$/m)?.[1].trim() ?? "";
