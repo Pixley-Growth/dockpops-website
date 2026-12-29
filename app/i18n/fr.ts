@@ -125,7 +125,7 @@ export const fr: Dict = {
     ],
     directLead: "Vous utilisez le téléchargement direct ?",
     directLink: "Acheter Premium",
-    directNote: "Votre clé de licence arrive par e-mail.",
+    directNote: "Votre clé de licence se trouve dans le portail client, accessible depuis votre reçu.",
   },
   faq: {
     title: "Vos questions, nos réponses.",
@@ -168,7 +168,7 @@ export const fr: Dict = {
       },
       {
         q: "J’ai perdu ma clé de licence. Comment la retrouver ?",
-        a: "Elle se trouve dans l’e-mail reçu lors de l’achat de Premium. Vous pouvez aussi vous connecter au portail client à l’adresse polar.sh/pixley/portal avec cette adresse e-mail pour la voir. Toujours bloqué ? Écrivez-nous à dockpops@pixleygrowth.com.",
+        a: "Elle se trouve dans le portail client. Ouvrez le lien figurant dans le reçu de votre achat Premium, ou connectez-vous à l’adresse polar.sh/pixley/portal avec l’adresse e-mail utilisée pour l’achat. Toujours bloqué ? Écrivez-nous à dockpops@pixleygrowth.com.",
       },
       {
         q: "J’ai acheté Premium sur le Mac App Store. Ai-je besoin d’une clé de licence ?",

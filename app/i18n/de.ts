@@ -129,7 +129,7 @@ export const de: Dict = {
     ],
     directLead: "Direkter Download?",
     directLink: "Premium kaufen",
-    directNote: "Den Lizenzschlüssel bekommst du per E-Mail.",
+    directNote: "Deinen Lizenzschlüssel findest du im Kundenportal, das in deiner Quittung verlinkt ist.",
   },
   faq: {
     title: "Fragen und Antworten.",
@@ -172,7 +172,7 @@ export const de: Dict = {
       },
       {
         q: "Ich habe meinen Lizenzschlüssel verloren. Wo finde ich ihn?",
-        a: "Er steht in der E-Mail, die du beim Kauf von Premium bekommen hast. Du kannst dich auch mit dieser E-Mail-Adresse im Kundenportal unter polar.sh/pixley/portal anmelden und ihn dort sehen. Kommst du nicht weiter? Schreib an dockpops@pixleygrowth.com.",
+        a: "Er steht im Kundenportal. Öffne den Link in der Quittung, die du beim Kauf von Premium bekommen hast, oder melde dich unter polar.sh/pixley/portal mit der E-Mail-Adresse an, mit der du gekauft hast. Kommst du nicht weiter? Schreib an dockpops@pixleygrowth.com.",
       },
       {
         q: "Ich habe Premium im Mac App Store gekauft. Brauche ich einen Lizenzschlüssel?",

@@ -124,10 +124,11 @@ export const en = {
       "Pin a Pop, Open All, and more sort orders",
       "The Assistant (macOS 27) and Apple Intelligence suggestions (macOS 26)",
     ],
-    // The direct download's Premium is bought on Polar, which emails a license key.
+    // The direct download's Premium is bought on Polar. Polar's receipt has no key; it links to the
+    // customer portal, where the license key is.
     directLead: "Using the direct download?",
     directLink: "Buy Premium",
-    directNote: "Your license key arrives by email.",
+    directNote: "Your license key is in the customer portal your receipt links to.",
   },
   faq: {
     title: "Questions, answered.",
@@ -170,7 +171,7 @@ export const en = {
       },
       {
         q: "I lost my license key. How do I find it?",
-        a: "It’s in the email you got when you bought Premium. You can also sign in to the customer portal at polar.sh/pixley/portal with that email address to see it. Still stuck? Write to dockpops@pixleygrowth.com.",
+        a: "It’s in the customer portal. Open the link in the receipt you got when you bought Premium, or sign in at polar.sh/pixley/portal with the email address you bought with. Still stuck? Write to dockpops@pixleygrowth.com.",
       },
       {
         q: "I bought Premium in the Mac App Store. Do I need a license key?",

@@ -128,7 +128,7 @@ export const ja: Dict = {
     ],
     directLead: "直接ダウンロード版をお使いですか？",
     directLink: "Premiumを購入",
-    directNote: "ライセンスキーはメールで届きます。",
+    directNote: "ライセンスキーは、領収書のリンクから開けるカスタマーポータルで確認できます。",
   },
   faq: {
     title: "よくある質問。",
@@ -171,7 +171,7 @@ export const ja: Dict = {
       },
       {
         q: "ライセンスキーをなくしました。どこで確認できますか？",
-        a: "Premiumを購入したときに届いたメールに記載されています。そのメールアドレスでカスタマーポータル（polar.sh/pixley/portal）にサインインして確認することもできます。それでも見つからない場合は、dockpops@pixleygrowth.comまでご連絡ください。",
+        a: "カスタマーポータルで確認できます。Premium購入時に届いた領収書のリンクを開くか、購入時のメールアドレスでpolar.sh/pixley/portalにサインインしてください。それでも見つからない場合は、dockpops@pixleygrowth.comまでご連絡ください。",
       },
       {
         q: "Mac App StoreでPremiumを購入しました。ライセンスキーは必要ですか？",

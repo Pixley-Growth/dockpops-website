@@ -128,7 +128,7 @@ export const zhHans: Dict = {
     ],
     directLead: "使用直接下载版？",
     directLink: "购买 Premium",
-    directNote: "许可证密钥会通过电子邮件发送给你。",
+    directNote: "许可证密钥在收据所链接的客户门户中。",
   },
   faq: {
     title: "有问必答。",
@@ -167,7 +167,7 @@ export const zhHans: Dict = {
       },
       {
         q: "我的许可证密钥丢了，怎么找回？",
-        a: "它在你购买 Premium 时收到的电子邮件里。你也可以用该邮箱地址登录客户门户（polar.sh/pixley/portal）查看。仍然找不到？请写信至 dockpops@pixleygrowth.com。",
+        a: "它在客户门户中。打开购买 Premium 时收到的收据里的链接，或用购买时的邮箱地址登录 polar.sh/pixley/portal。仍然找不到？请写信至 dockpops@pixleygrowth.com。",
       },
       {
         q: "我在 Mac App Store 购买了 Premium，还需要许可证密钥吗？",

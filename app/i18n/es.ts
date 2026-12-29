@@ -123,7 +123,7 @@ export const es: Dict = {
     ],
     directLead: "¿Usas la descarga directa?",
     directLink: "Compra Premium",
-    directNote: "Recibirás tu clave de licencia por correo.",
+    directNote: "Tu clave de licencia está en el portal de clientes que enlaza tu recibo.",
   },
   faq: {
     title: "Preguntas y respuestas.",
@@ -166,7 +166,7 @@ export const es: Dict = {
       },
       {
         q: "Perdí mi clave de licencia. ¿Cómo la encuentro?",
-        a: "Está en el correo que recibiste al comprar Premium. También puedes iniciar sesión en el portal de clientes en polar.sh/pixley/portal con ese correo para verla. ¿Sigues con problemas? Escríbenos a dockpops@pixleygrowth.com.",
+        a: "Está en el portal de clientes. Abre el enlace del recibo que recibiste al comprar Premium, o inicia sesión en polar.sh/pixley/portal con el correo con el que compraste. ¿Sigues con problemas? Escríbenos a dockpops@pixleygrowth.com.",
       },
       {
         q: "Compré Premium en la Mac App Store. ¿Necesito una clave de licencia?",
