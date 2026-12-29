@@ -74,21 +74,12 @@ export function Guide({
   };
 
   return (
-    <div className="min-h-screen bg-black text-[#f5f5f7]">
+    <Shell>
       <script
         type="application/ld+json"
         // JSON.stringify can't produce "</script>" from these strings, but escape "<" anyway.
         dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
       />
-      {/* Menu bar (matches the privacy page) */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-black/60 backdrop-blur-xl border-b border-white/10">
-        <div className="max-w-6xl mx-auto px-6 h-10 flex items-center justify-between text-[13px]">
-          <Link href="/" className="text-white font-bold text-sm tracking-tight">DockPops</Link>
-          <Link href="/" className="text-white/50 hover:text-white/80 transition-colors">← Back to home</Link>
-        </div>
-      </nav>
-
-      <main className="max-w-2xl mx-auto px-6 pt-24 pb-24">
         <article>
           <h1 className="text-4xl font-bold leading-tight mb-3">{title}</h1>
           <p className="text-white/40 text-sm mb-10">
@@ -108,7 +99,25 @@ export function Guide({
             </dl>
           </section>
         </article>
-      </main>
+    </Shell>
+  );
+}
+
+/** The page around a guide or the guides list: the privacy page's menu bar and one column. */
+export function Shell({ children }: { children: ReactNode }) {
+  return (
+    <div className="min-h-screen bg-black text-[#f5f5f7]">
+      {/* Menu bar (matches the privacy page) */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-black/60 backdrop-blur-xl border-b border-white/10">
+        <div className="max-w-6xl mx-auto px-6 h-10 flex items-center justify-between text-[13px]">
+          <Link href="/" className="text-white font-bold text-sm tracking-tight">DockPops</Link>
+          <span className="flex gap-5">
+            <Link href="/guides" className="text-white/50 hover:text-white/80 transition-colors">Guides</Link>
+            <Link href="/" className="text-white/50 hover:text-white/80 transition-colors">← Back to home</Link>
+          </span>
+        </div>
+      </nav>
+      <main className="max-w-2xl mx-auto px-6 pt-24 pb-24">{children}</main>
     </div>
   );
 }

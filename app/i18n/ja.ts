@@ -195,6 +195,7 @@ export const ja: Dict = {
   footer: {
     rights: "Pixley Growth LLC. All rights reserved.",
     privacy: "プライバシーポリシー",
+    guides: null,
     support: "サポート",
     language: "言語",
   },
