@@ -3,8 +3,11 @@ import { LOCALES, homeHref, languageAlternates } from "./i18n/locales";
 
 const SITE = "https://dockpops.com";
 
+/** The English guides (app/(en)/guides/*). */
+const GUIDES = ["/guides/launchpad-on-mac", "/guides/customize-mac-dock"];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Each language's home page (with its hreflang siblings), then the privacy policy.
+  // Each language's home page (with its hreflang siblings), the guides, then the privacy policy.
   // /connected redirects to /.
   const languages = Object.fromEntries(
     Object.entries(languageAlternates).map(([lang, path]) => [lang, `${SITE}${path === "/" ? "/" : path}`]),
@@ -16,6 +19,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: l.path ? 0.8 : 1,
       alternates: { languages },
+    })),
+    ...GUIDES.map((path) => ({
+      url: `${SITE}${path}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
     {
       url: `${SITE}/privacy`,
