@@ -7,6 +7,14 @@ export const metadata: Metadata = {
   description:
     "DockPops keeps everything on your Mac — no analytics, no tracking, no cloud sync, no telemetry. Read the full privacy policy.",
   alternates: { canonical: "/privacy" },
+  openGraph: {
+    type: "website",
+    siteName: "DockPops",
+    locale: "en_US",
+    title: "Privacy Policy — DockPops",
+    url: "/privacy",
+    images: [{ url: "/og/en.png", width: 1280, height: 720 }],
+  },
 };
 
 /* Mirrors the in-app privacy docs — DockPops HelpBook 17-privacy-and-data, in its App Store
