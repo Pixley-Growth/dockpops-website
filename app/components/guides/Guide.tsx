@@ -48,7 +48,7 @@ export function Guide({
         url,
         inLanguage: "en",
         dateModified: updatedISO,
-        image: `${SITE}/og-6.png`,
+        image: `${SITE}/og/en.png`,
         author: { "@type": "Organization", name: "DockPops", url: SITE },
         publisher: { "@type": "Organization", name: "DockPops", url: SITE },
         about: { "@type": "SoftwareApplication", name: "macOS" },

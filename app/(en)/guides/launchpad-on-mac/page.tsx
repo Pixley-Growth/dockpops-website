@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     title: "Where Is Launchpad on Mac? macOS 27 Explained",
     description: DESCRIPTION,
     url: PATH,
-    images: [{ url: "/og-6.png", width: 1280, height: 720 }],
+    images: [{ url: "/og/en.png", width: 1280, height: 720 }],
   },
-  twitter: { card: "summary_large_image", title: "Where Is Launchpad on Mac? macOS 27 Explained", description: DESCRIPTION, images: ["/og-6.png"] },
+  twitter: { card: "summary_large_image", title: "Where Is Launchpad on Mac? macOS 27 Explained", description: DESCRIPTION, images: ["/og/en.png"] },
 };
 
 const FAQ: FaqItem[] = [

@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     title: "How to Customize and Organize Your Mac Dock",
     description: DESCRIPTION,
     url: PATH,
-    images: [{ url: "/og-6.png", width: 1280, height: 720 }],
+    images: [{ url: "/og/en.png", width: 1280, height: 720 }],
   },
-  twitter: { card: "summary_large_image", title: "How to Customize and Organize Your Mac Dock", description: DESCRIPTION, images: ["/og-6.png"] },
+  twitter: { card: "summary_large_image", title: "How to Customize and Organize Your Mac Dock", description: DESCRIPTION, images: ["/og/en.png"] },
 };
 
 const FAQ: FaqItem[] = [

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Mac Dock Guides — DockPops",
     description: DESCRIPTION,
     url: "/guides",
-    images: [{ url: "/og-6.png", width: 1280, height: 720 }],
+    images: [{ url: "/og/en.png", width: 1280, height: 720 }],
   },
 };
 
