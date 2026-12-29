@@ -7,14 +7,14 @@ const SITE = "https://dockpops.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Each language's home page (with its hreflang siblings), the guides, then the privacy policy.
-  // /connected redirects to /.
+  // /connected redirects to /. No lastModified: it was the build time on every deploy, which
+  // search engines learn to ignore.
   const languages = Object.fromEntries(
     Object.entries(languageAlternates).map(([lang, path]) => [lang, `${SITE}${path === "/" ? "/" : path}`]),
   );
   return [
     ...LOCALES.map((l) => ({
       url: `${SITE}${homeHref(l)}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: l.path ? 0.8 : 1,
       alternates: { languages },
@@ -27,7 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: `${SITE}/privacy`,
-      lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.3,
     },

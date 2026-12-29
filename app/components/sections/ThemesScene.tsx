@@ -43,6 +43,8 @@ export default function ThemesScene({ t }: { t: Dict }) {
             width={shot.width / 2}
             height={shot.height / 2}
             alt={`${current.theme}, ${t.look.views[view]}`}
+            loading="lazy"
+            fetchPriority="low"
           />
         </div>
         <div className="dp-themes-controls" onPointerEnter={() => warm()} onFocus={() => warm()}>

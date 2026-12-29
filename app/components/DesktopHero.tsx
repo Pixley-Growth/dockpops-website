@@ -165,6 +165,7 @@ export default function DesktopHero({ t }: { t: Dict }) {
                 pop={open}
                 scale={place.scale}
                 playing={onScreen}
+                eager
                 className={reduce ? "" : "dp-pop-in"}
               />
             ) : (

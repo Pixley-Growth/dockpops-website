@@ -178,7 +178,7 @@ export function SiteFooter({ t }: { t: Dict }) {
         </nav>
         <nav className="dp-footer-langs" aria-label={t.footer.language}>
           {LOCALES.map((l) => (
-            <a key={l.lang} href={homeHref(l)} lang={l.lang} hrefLang={l.lang} aria-current={l.lang === t.lang ? "page" : undefined}>
+            <a key={l.lang} href={homeHref(l)} lang={l.lang} hrefLang={l.hreflang} aria-current={l.lang === t.lang ? "page" : undefined}>
               {l.name}
             </a>
           ))}

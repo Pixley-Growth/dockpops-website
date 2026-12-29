@@ -1,6 +1,7 @@
 import type { Dict } from "../i18n/en";
 import { localeOf } from "../i18n/locales";
 import MenuBar from "./MenuBar";
+import StructuredData from "./StructuredData";
 import DesktopHero from "./DesktopHero";
 import PopFXScene from "./PopFXScene";
 import FilesScene from "./sections/FilesScene";
@@ -12,6 +13,7 @@ import { TrustRow, Everyday, Pricing, Faq, SiteFooter } from "./sections/InfoSec
 export default function Home({ t }: { t: Dict }) {
   return (
     <div id="top">
+      <StructuredData t={t} />
       <MenuBar t={t} />
       <main>
         <DesktopHero t={t} />

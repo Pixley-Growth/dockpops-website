@@ -70,6 +70,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // www.dockpops.com served a duplicate of every page. One host: the apex.
+        source: "/:path*",
+        has: [{ type: "host", value: "www.dockpops.com" }],
+        destination: "https://dockpops.com/:path*",
+        permanent: true,
+      },
+      {
         // The Connected-podcast promo landing page is retired. Send it home.
         // Temporary (307) on purpose: the URL can be revived for a future
         // promo without browsers having permanently cached the redirect.

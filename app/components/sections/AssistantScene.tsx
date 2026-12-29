@@ -67,6 +67,8 @@ export default function AssistantScene({ t }: { t: Dict }) {
               key={shot.src}
               src={popFile(shot.src)}
               alt=""
+              loading="lazy"
+              fetchPriority="low"
               width={shot.width / 2}
               height={shot.height / 2}
               style={{ width: `${(shot.width / STAGE.width) * 100}%` }}

@@ -1,0 +1,16 @@
+# DockPops
+
+> DockPops is a Mac app that adds custom folders, called Pops, to your Dock. Click a DockPops icon and a grid of your apps, files, folders, and links pops up. Free to download; Premium is one purchase ($4.99 in the US), no subscription. Runs on macOS Sonoma (14) or later.
+
+- Free: 2 Pops with up to 6 apps or links each, a Dock icon for each Pop, swiping between Pops, folder browsing, Menu Bar Mode.
+- Premium: up to 100 Pops with 25 items each; files and folders in your Pops; 23 themes and PopFX backgrounds; List and Tiles views; a keyboard shortcut for each Pop; the Assistant (macOS 27) and Apple Intelligence suggestions (macOS 26 or later).
+- Get it: the Mac App Store (https://apps.apple.com/app/dockpops/id6759999009) or the direct download at https://dockpops.com. The two are bought separately: in the Mac App Store version Premium is an in-app purchase; the direct download uses a license key.
+- Multiple Dock icons in the Mac App Store version use the free DockPops Companion.
+- Privacy: no analytics, no tracking, and no ads in the app. Your Pops stay on your Mac.
+- Support: dockpops@pixleygrowth.com
+
+## Pages
+
+- [Home, features, pricing, and FAQ](https://dockpops.com/)
+- [Privacy Policy](https://dockpops.com/privacy)
+- The home page in other languages: [Deutsch](https://dockpops.com/de), [Español](https://dockpops.com/es), [Français](https://dockpops.com/fr), [日本語](https://dockpops.com/ja), [简体中文](https://dockpops.com/zh-hans)
