@@ -30,11 +30,15 @@ export default function LivePop({
   pop,
   scale = 1,
   playing = true,
+  eager = false,
   className = "",
 }: {
   pop: PopAsset;
   scale?: number;
   playing?: boolean;
+  /** Load the capture at once (the hero's Pop). Every other LivePop is below the fold: lazy, so
+   *  the page doesn't preload megabytes of PopFX foregrounds before the hero. */
+  eager?: boolean;
   className?: string;
 }) {
   const look = pop.fx ? LOOKS[pop.fx] : undefined;
@@ -115,7 +119,7 @@ export default function LivePop({
   }, [look, playing, onScreen, reduce]);
 
   if (!look || failed) {
-    return <PopClip pop={pop} scale={scale} eager className={className} />;
+    return <PopClip pop={pop} scale={scale} eager={eager} className={className} />;
   }
 
   // PopFXPointerModel.stroke: the first point is the anchor; then a stamp each time the hand
@@ -166,7 +170,14 @@ export default function LivePop({
         aria-hidden
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="dp-livepop-fg" src={popFile(`${pop.slug}-fg.webp`)} alt="" draggable={false} />
+      <img
+        className="dp-livepop-fg"
+        src={popFile(`${pop.slug}-fg.webp`)}
+        alt=""
+        draggable={false}
+        loading={eager ? "eager" : "lazy"}
+        fetchPriority={eager ? "auto" : "low"}
+      />
       <span className="dp-livepop-name" style={{ color: look.label }}>
         {pop.name}
         <svg viewBox="0 0 10 6" aria-hidden>

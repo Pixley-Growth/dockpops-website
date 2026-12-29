@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { Dict } from "./en";
-import { homeHref, languageAlternates, localeOf } from "./locales";
+import { LOCALES, homeHref, languageAlternates, localeOf } from "./locales";
 
 /** What every root layout shares: the absolute base for social images, and the theme color. */
 export const siteMetadata: Metadata = {
@@ -12,22 +12,29 @@ export const siteViewport: Viewport = { themeColor: "#5b2bc4" };
 
 /** A home page's metadata in its language: title, description, canonical, hreflang, cards. */
 export function homeMetadata(t: Dict): Metadata {
-  const url = homeHref(localeOf(t.lang));
+  const locale = localeOf(t.lang);
+  const url = homeHref(locale);
+  // Each language's own card (public/og/, made by tools/make-og-cards.py from its hero).
+  const card = `/og/${locale.path || "en"}.png`;
   return {
     title: t.meta.title,
     description: t.meta.description,
     alternates: { canonical: url, languages: languageAlternates },
     openGraph: {
+      type: "website",
+      siteName: "DockPops",
+      locale: locale.ogLocale,
+      alternateLocale: LOCALES.filter((l) => l !== locale).map((l) => l.ogLocale),
       title: t.meta.title,
       description: t.meta.description,
       url,
-      images: [{ url: "/og-6.png", width: 1280, height: 720 }],
+      images: [{ url: card, width: 1280, height: 720, alt: t.meta.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: t.meta.title,
       description: t.meta.description,
-      images: ["/og-6.png"],
+      images: [card],
     },
   };
 }
