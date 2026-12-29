@@ -190,6 +190,7 @@ export const es: Dict = {
   footer: {
     rights: "Pixley Growth LLC. Todos los derechos reservados.",
     privacy: "Política de privacidad",
+    help: null,
     support: "Soporte",
     language: "Idioma",
   },

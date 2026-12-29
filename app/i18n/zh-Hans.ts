@@ -191,6 +191,7 @@ export const zhHans: Dict = {
   footer: {
     rights: "Pixley Growth LLC 保留所有权利。",
     privacy: "隐私政策",
+    help: null,
     support: "支持",
     language: "语言",
   },

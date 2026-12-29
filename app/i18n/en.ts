@@ -195,6 +195,8 @@ export const en = {
   footer: {
     rights: "Pixley Growth LLC. All rights reserved.",
     privacy: "Privacy Policy",
+    // The help center (/help) is English only for now; the other languages set null and hide the link.
+    help: "Help" as string | null,
     support: "Support",
     language: "Language",
   },

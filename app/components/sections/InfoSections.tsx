@@ -172,6 +172,7 @@ export function SiteFooter({ t }: { t: Dict }) {
         </span>
         <nav aria-label={t.a11y.footer}>
           <a href="/privacy">{t.footer.privacy}</a>
+          {t.footer.help && <a href="/help">{t.footer.help}</a>}
           <a href="#support">{t.footer.support}</a>
           <ConsentSettingsLink label={t.consent.settings} />
         </nav>
