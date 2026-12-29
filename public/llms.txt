@@ -12,5 +12,6 @@
 ## Pages
 
 - [Home, features, pricing, and FAQ](https://dockpops.com/)
+- [DockPops Help: how to use every feature](https://dockpops.com/help), the app's own help, one page per topic
 - [Privacy Policy](https://dockpops.com/privacy)
 - The home page in other languages: [Deutsch](https://dockpops.com/de), [Español](https://dockpops.com/es), [Français](https://dockpops.com/fr), [日本語](https://dockpops.com/ja), [简体中文](https://dockpops.com/zh-hans)
